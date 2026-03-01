@@ -1,0 +1,6 @@
+{
+  "window.commandCenter": 1,
+  "workbench.sideBar.location": "right",
+  "editor.minimap.enabled": true,
+  "files.autoSave": "afterDelay"
+}
